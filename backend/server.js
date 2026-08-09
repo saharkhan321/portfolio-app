@@ -48,7 +48,7 @@ app.get('/', (req, res) => {
 });
 
 // Save a new contact message
-app.post('https://portfolio-app-production-4f42.up.railway.app/messages', (req, res) => {
+app.post( '/messages', (req, res) => {
   const { name, email, message } = req.body;
 
   if (!name || !email || !message) {

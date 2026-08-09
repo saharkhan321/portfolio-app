@@ -9,7 +9,7 @@ const isLocal = window.location.hostname === 'localhost' || window.location.host
 
 const API_URL = isLocal
   ? 'http://localhost:3000/messages'
-  : 'https://portfolio-app-production-4f42.up.railway.app/massages'; // update this after deploying
+  : 'https://portfolio-app-production-4f42.up.railway.app/messages'; // update this after deploying
 
 contactForm.addEventListener('submit', async (e) => {
   e.preventDefault(); // stop the page from refreshing on submit
